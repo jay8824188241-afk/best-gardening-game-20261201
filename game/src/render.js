@@ -670,7 +670,7 @@ export function createRenderer(canvas) {
     lines.forEach((line, i) => text(line, 640, 382 + i * 20, 14, PALETTE.ink, 'center'));
     if (ui.best > 0) text(`Best festival score so far: ${ui.best}`, 640, 512, 13, PALETTE.muted, 'center');
     button(OVERLAY_BUTTONS.titleStart, 'Start gardening', PALETTE.good, '#ffffff', 17);
-    text('Mouse or keyboard · Space to start', 640, 592, 12, PALETTE.muted, 'center');
+    text('Mouse or keyboard · Space to start', 640, 584, 12, PALETTE.muted, 'center');
   }
 
   function drawPauseOverlay() {
